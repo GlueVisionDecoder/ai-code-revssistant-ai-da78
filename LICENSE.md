@@ -1,4 +1,4 @@
-# 
+# Exclusive AI Code Review Assistant tools. Featuring reinforcement-learning and natural-language-processing — optimized for maximum performance.
 
 
 
